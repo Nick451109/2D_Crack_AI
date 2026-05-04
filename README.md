@@ -1,6 +1,14 @@
 # 2D Crack AI Dataset  
 **AI-Driven Visual Inspection System for Crack Characterisation and Strength Estimation of Lime Mortar**
 
+<p align="center">
+  <img src="figures/pipeline_overview.png" alt="Overview of the proposed AI-driven crack inspection pipeline" width="900">
+</p>
+
+<p align="center">
+  <em>Overview of the proposed AI-driven visual inspection pipeline for crack characterisation, crack quantification, and strength estimation of lime mortar specimens.</em>
+</p>
+
 ## Repository Overview
 
 This repository will host the dataset associated with the paper:
@@ -16,16 +24,6 @@ The repository focuses on two main data components:
 
 Although stereo image pairs were captured during the experiments, the **left view** is the main image source used for downstream crack analysis, while the **right view** was retained for traceability and consistency checks. In parallel, the sensor stream provides the mechanical context linked to each visual observation, preserving explicit image-to-measurement correspondence across the experiment.
 
----
-## Proposed Pipeline
-
-<p align="center">
-  <img src="figures/pipeline_overview.png" alt="Overview of the proposed AI-driven crack inspection pipeline" width="900">
-</p>
-
-<p align="center">
-  <em>Overview of the proposed AI-driven visual inspection pipeline for crack characterisation, crack quantification, and strength estimation of lime mortar specimens.</em>
-</p>
 ---
 
 ## Abstract
